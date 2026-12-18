@@ -1,4 +1,120 @@
 {
-  "last_updated": null,
-  "papers": []
+  "last_updated": "2026-12-18",
+  "papers": [
+    {
+      "title": "Molecularly imprinted nanopores for multiplexed sensing, controlled release and in-edge computing",
+      "doi": "10.1038/s41565-026-02363-2",
+      "authors": "Ali Douaki, Shukun Weng, Silvia Dante, et al.",
+      "journal": "Nature Nanotechnology",
+      "published": "2026-12-17",
+      "issue": "2026-12-18",
+      "tags": [
+        "Nanopores",
+        "Biosensors",
+        "Bioelectronics"
+      ],
+      "findings": "Solid-state pores coated with target-selective imprinted polymers distinguished dopamine, GABA and histamine. Isolated chambers supported multiplexed detection at 3 µm spatial and 100 ms temporal resolution; the dopamine detection limit was 2.8 pM. Ionic circuits linked sensing to release and demonstrated logic operations.",
+      "relevance": "A direct route to selective ionic-current sensing and integrated closed-loop bioelectronics.",
+      "gaps": "Interpretation: test chronic biofouling, in-vivo selectivity and device-to-device calibration at larger array sizes. Device experiments used at least three replicates; clinical performance is not established.",
+      "q1_verified": true,
+      "q1_source": "SCImago 2025, Nanoscience and Nanotechnology, Q1 — https://www.scimagojr.com/journalrank.php?category=2509",
+      "source_url": "https://doi.org/10.1038/s41565-026-02363-2"
+    },
+    {
+      "title": "Data-efficient and interpretable nanopore signal prediction via nucleobase-level mapping of atomic-level spatio-temporal translocation dynamics",
+      "doi": "10.1038/s41467-026-81234-9",
+      "authors": "Hu Jiayao, Jintao Zhu, Xuyang Zhao, Qingyuan Fan, Junyao Li, Luping Fang, Qing Pan, Yi Li",
+      "journal": "Nature Communications",
+      "published": "2026-12-18",
+      "issue": "2026-12-18",
+      "tags": [
+        "Nanopores",
+        "Signal processing",
+        "AI modeling",
+        "Sequencing"
+      ],
+      "findings": "BEAST represents nucleotide atomic structure and sequence order using graph and temporal learning. The authors report 47–75% lower current prediction error versus comparator models and evaluation across R9.4.1, R10.4.1 and RNA004 chemistries; performance remained competitive with sparse training data.",
+      "relevance": "Useful for synthetic training data, modified-base discrimination and physics-informed interpretation of nanopore signals.",
+      "gaps": "Interpretation: test transfer to independently acquired traces, new modifications and solid-state nanopores. Reported evaluation used computational partitions rather than biological replicates.",
+      "q1_verified": true,
+      "q1_source": "SCImago 2025, Multidisciplinary, Q1 — https://www.scimagojr.com/journalsearch.php?q=19700182758&tip=sid",
+      "source_url": "https://doi.org/10.1038/s41467-026-81234-9"
+    },
+    {
+      "title": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor",
+      "doi": "10.1038/s41563-026-02833-x",
+      "authors": "Ziqin Meng, Jing Lou, Yuanyuan Yang, et al.",
+      "journal": "Nature Materials",
+      "published": "2026-12-18",
+      "issue": "2026-12-18",
+      "tags": [
+        "Biosensors",
+        "Optical sensing",
+        "Biomedical engineering"
+      ],
+      "findings": "An optical sensing system incorporating spray-coated MXene nanosheets distinguished extracellular vesicles from gastric cancer and gastric epithelial cells despite similar optical signatures. The reported detection limit was 1,000 particles/mL.",
+      "relevance": "Potential label-free approach to discriminating closely related disease biomarkers.",
+      "gaps": "Interpretation: establish specificity and reproducibility in blinded patient plasma cohorts, assess interference and batch-to-batch MXene variation. Abstract-level evidence does not establish diagnostic performance.",
+      "q1_verified": true,
+      "q1_source": "SCImago 2025, Materials Science (miscellaneous), Q1 — https://www.scimagojr.com/journalsearch.php?q=17854&tip=sid",
+      "source_url": "https://doi.org/10.1038/s41563-026-02833-x"
+    },
+    {
+      "title": "Task-evoked multimodal wearable sensing for community-based cognitive impairment assessment",
+      "doi": "10.1038/s41467-026-80120-8",
+      "authors": "M. Zhao, L. Zhao, H. Yin, et al.",
+      "journal": "Nature Communications",
+      "published": "2026-12-15",
+      "issue": "2026-12-18",
+      "tags": [
+        "Wearable sensors",
+        "Signal processing",
+        "Health analytics"
+      ],
+      "findings": "Simultaneous EEG, ECG, speech and video recordings during cognitive tasks were analyzed in 1,385 older adults in Nanjing. The reported AUROC was 0.93 in development and 0.90 in an external validation cohort of 554 people.",
+      "relevance": "Shows how synchronized physiological and behavioral features can complement cognitive screening.",
+      "gaps": "Interpretation: evaluate generalization to other languages, communities and sensor configurations, and quantify the contribution of each modality. Validation was within one city.",
+      "q1_verified": true,
+      "q1_source": "SCImago 2025, Multidisciplinary, Q1 — https://www.scimagojr.com/journalsearch.php?q=19700182758&tip=sid",
+      "source_url": "https://doi.org/10.1038/s41467-026-80120-8"
+    },
+    {
+      "title": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps",
+      "doi": "10.1038/s41467-026-80297-y",
+      "authors": "Caspar Gross, Ramya Potabattula, Fubo Cheng, Sarah Leuchtenberg, Hanna Sophie Hartung, Beate Kristmann, Elena Buena-Atienza, Nicolas Casadei, Stephan Ossowski, Olaf Riess",
+      "journal": "Nature Communications",
+      "published": "2026-12-14",
+      "issue": "2026-12-18",
+      "tags": [
+        "Sequencing",
+        "Nanopores",
+        "Genomics"
+      ],
+      "findings": "An Oxford Nanopore-only workflow integrated ultra-long reads with chromatin-contact information across 23 individuals, yielding 360 gapless chromosomes and 446 near-complete scaffolds. It supported parental-origin assignment and allele-specific chromatin analysis.",
+      "relevance": "Reduces dependence on multiple sequencing platforms for integrated genome and epigenome characterization.",
+      "gaps": "Interpretation: quantify cost, coverage requirements and error modes across diverse clinical specimens and independent laboratories. Evidence is from a selected research cohort.",
+      "q1_verified": true,
+      "q1_source": "SCImago 2025, Multidisciplinary, Q1 — https://www.scimagojr.com/journalsearch.php?q=19700182758&tip=sid",
+      "source_url": "https://doi.org/10.1038/s41467-026-80297-y"
+    },
+    {
+      "title": "RNAGenesis: a generative foundation model for functional RNA therapeutics",
+      "doi": "10.1038/s41467-026-80093-8",
+      "authors": "Zaixi Zhang, Ruofan Jin, Linlin Chao, et al.",
+      "journal": "Nature Communications",
+      "published": "2026-12-14",
+      "issue": "2026-12-18",
+      "tags": [
+        "AI modeling",
+        "Biomedical engineering",
+        "RNA"
+      ],
+      "findings": "A sequence encoder and latent diffusion model were used for RNA prediction and functional design. Authors report leading performance on 10 of 13 BEACON tasks and experimental validation of an aptamer with 4.02 nM affinity plus improved gene-editing guide scaffolds.",
+      "relevance": "Demonstrates a generative AI approach for designing recognition molecules relevant to biosensors and therapeutic research.",
+      "gaps": "Interpretation: benchmark prospectively on unseen targets and compare performance under experimentally realistic assay conditions. Selected wet-lab validations do not demonstrate broad clinical utility.",
+      "q1_verified": true,
+      "q1_source": "SCImago 2025, Multidisciplinary, Q1 — https://www.scimagojr.com/journalsearch.php?q=19700182758&tip=sid",
+      "source_url": "https://doi.org/10.1038/s41467-026-80093-8"
+    }
+  ]
 }
